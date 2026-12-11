@@ -293,11 +293,9 @@ Now to place this on the landing page please follow the below steps:
 5\. Finally Save and Publish the created tags and triggers in the GTM container.
 
 
-
 **How To import mFilterIt Template in GTM**
 
 Follow the below instructions to import mfilterit visit and event pixel template into GTM container.
-
 
 
 1\. Go to templates from the left menu on the GTM interface.
