@@ -15,5 +15,5 @@
 homepage: "https://www.mfilterit.com"
 documentation: "https://www.mfilterit.com/resources/integration-steps"
 versions:
-  - sha: 6eba6f76ac61ee287d93b405e6c8e5ece980d3c0
+  - sha: 886627d1baab06553a7435194a0ffad0f172f56f
     changeNotes: Initial Version
