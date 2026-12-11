@@ -44,7 +44,6 @@ One important step to this journey, is acquiring users inorganically using platf
 Mfilterit provides an easy, JavaScript based solution, which gets embedded on the landing page as a simple pixel, which can be integrated via tag management tools like Google Tag Manager Adobe Launch, etc. or can be directly placed on the header of the source code of webpage, being used as a landing page or thank you page in the user journey. It detects new and unique users who are coming and registering using the browser.
 
 
-
 Key benefits of using MfilterIt tool:
 
 1.  It does not depend on the cookie to identify uniqueness of users. This is important since cookies are easily cleaned by users or even blocked by the Incognito mode in browsers. And as the world is moving towards a cookie less environment, mfilterit pixels plays a vital role in identifying and differentiating a genuine user from a bot traffic.
